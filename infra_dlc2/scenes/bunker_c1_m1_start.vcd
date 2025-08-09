@@ -1,0 +1,152 @@
+// Choreo version 1
+actor "player"
+{
+  channel "talk"
+  {
+    event speak "officeblackout.monologue.here_we_go_again"
+    {
+      time 8.979393 10.503135
+      param "Player.PhoneCall.Reserve1.FinallyHere"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Player.PhoneCall.Reserve1.Tips"
+    {
+      time 10.872727 13.758124
+      param "Player.PhoneCall.Reserve1.Tips"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "player.phonecall.tunnel2.bossinvaluable"
+    {
+      time 14.321746 21.038185
+      param "player.phonecall.tunnel2.bossinvaluable"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "player.phonecall.tunnel2.care"
+    {
+      time 21.453121 23.041693
+      param "player.phonecall.tunnel2.care"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "player.phonecall.tunnel2.bossthanks"
+    {
+      time 23.321213 24.021168
+      param "player.phonecall.tunnel2.bossthanks"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Player.PhoneCall.Reserve1.PlayerBye"
+    {
+      time 24.405899 25.540592
+      param "Player.PhoneCall.Reserve1.PlayerBye"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Player.PhoneCall.Reserve1.BossBye"
+    {
+      time 25.999481 26.795059
+      param "Player.PhoneCall.Reserve2.End.BossBye"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+  channel "animation"
+  {
+    event sequence "draw"
+    {
+      time 0.001263 0.401263
+      param "draw"
+      fixedlength
+    }
+    event sequence "press"
+    {
+      time 0.401515 0.901515
+      param "fire"
+      fixedlength
+    }
+    event sequence "call"
+    {
+      time 0.904041 1.404041
+      param "answer"
+      fixedlength
+    }
+    event sequence "talk idle"
+    {
+      time 8.376868 27.874176
+      param "talk_idle"
+    }
+    event sequence "hang up"
+    {
+      time 27.897047 28.397047
+      param "hangup"
+    }
+    event sequence "holster"
+    {
+      time 28.921663 29.421663
+      param "holster"
+      fixedlength
+    }
+    event sequence "idle"
+    {
+      time 28.397051 28.921122
+      param "idle01"
+    }
+  }
+  channel "monologue"
+  {
+    event speak "phone.foley"
+    {
+      time 0.125000 1.806270
+      param "phone.foley"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "phone.connect"
+    {
+      time 2.041667 8.452188
+      param "phone.connect"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "phone.disconnect"
+    {
+      time 26.919056 28.777559
+      param "phone.disconnect"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "phone.foley"
+    {
+      time 29.044048 30.725319
+      param "phone.foley"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+
+scalesettings
+{
+  "CChoreoView" "52"
+  "RampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "SceneRampTool" "100"
+}
+fps 60
+snap off
+ignorePhonemes off
